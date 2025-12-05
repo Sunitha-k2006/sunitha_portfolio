@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.image-container {
+    text-align: center;  /* center the image */
+    margin: 20px 0;      /* space above and below */
+}
+
+.image-container img {
+    width: 80%;           /* adjust the size */
+    max-width: 600px;     /* never too big */
+    border-radius: 10px;  /* optional rounded corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* nice shadow */
+    transition: transform 0.3s ease;
+}
+
+.image-container img:hover {
+    transform: scale(1.05); /* subtle zoom on hover */
+}
+/* Body Styles */
+
+body {
+  background: #F7F5FF;       /* Lavender white background */
+  color: #1A1A1A;            /* Dark soft text */
+}
+
+/* Navigation Bar */
+.navbar {
+  width: 100%;
+  padding: 20px 40px;
+  background: #FFFFFF;       /* White navbar */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar a {
+  color: #3F3D56;            /* Deep grey-purple */
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 17px;
+}
+
+.navbar a:hover {
+  color: #6C63FF;            /* Violet hover */
+}
+
+/* Section Base Styles */
+.section {
+  padding: 80px 10%;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.7s ease-in-out;
+}
+
+.section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Home Section */
+.home-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 120px;
+}
+
+.text-area {
+  width: 55%;
+}
+
+.text-area h1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+  color: #1A1A1A;              /* Dark heading */
+}
+
+.text-area h1 span {
+  color: #6C63FF;             /* Violet highlight */
+}
+
+.text-area p {
+  font-size: 18px;
+  color: #3F3D56;              /* Soft grey-purple text */
+  line-height: 1.7;
+}
+
+/* Profile Photo */
+.image-area img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #6C63FF;   /* Violet border */
+  box-shadow: 0 0 18px rgba(108, 99, 255, 0.4);
+}
+
+/* Section Headings */
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #6C63FF;              /* Violet headings */
+}
+
+/* List Items (Projects / Achievements / Skills) */
+.section ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.section ul li {
+  background: #FFFFFF;         /* White card */
+  padding: 15px;
+  margin: 10px 0;
+  border-left: 4px solid #6C63FF;  /* Violet accent */
+  border-radius: 6px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  color: #1A1A1A;             /* Dark text */
+}
+
+/* Skills Section Specific (Optional Enhancement) */
+.skills-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skills-list li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(108, 99, 255, 0.25);
+}
+
+/* Contact Section */
+#contact {
+  padding: 80px 10%;
+  line-height: 2;
+}
+
+#contact h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #6C63FF;
+}
+
+#contact p {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #3F3D56;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+  .home-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-area, .image-area {
+    width: 100%;
+  }
+
+  .image-area img {
+    margin-top: 30px;
+  }
+
+  .skills-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.my-image {
+    width: 300px;    /* Adjust size */
+    height: auto;
+    border-radius: 10px;  /* Rounded corners */
+    display: block;
+    margin: 20px auto;    /* Center horizontally */
+}
+.my-image:hover {
+    box-shadow: 0 4px 15px rgba(108, 99, 255, 0.3); /* Subtle shadow on hover */
+}
